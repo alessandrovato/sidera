@@ -1,0 +1,7 @@
+# Cloudflare settings for the Sidera website.
+# The website is a set of static files in ./site; Cloudflare serves them.
+name = "sidera"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./site"
